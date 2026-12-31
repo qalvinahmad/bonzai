@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.png" width="96" alt="Bonzai icon" /></p>
+
 <h1 align="center">Bonzai</h1>
 <p align="center">Landing page for a bonsai and ornamental plant marketplace.</p>
 
@@ -31,6 +33,13 @@
 
 React, Vite, TanStack Router, TanStack Query, GSAP.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The code is in a private repository.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
